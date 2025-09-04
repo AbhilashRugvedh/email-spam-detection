@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Email Spam Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Email Spam Detection</h2>
+        <form action="/predict" method="POST">
+            <textarea name="email_text" rows="6" placeholder="Enter email text here..."></textarea>
+            <br>
+            <button type="submit">Check</button>
+        </form>
+
+        {% if result %}
+            <div class="result {{ result|lower }}">
+                <h3>Result: {{ result }}</h3>
+                <p><b>Email:</b> {{ email }}</p>
+                <button onclick="alert('Email deleted!')">Delete Email</button>
+                <button onclick="alert('Moved to Inbox!')">Move to Inbox</button>
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>

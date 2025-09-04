@@ -1,0 +1,22 @@
+email-spam-detection/
+│
+├── data/
+│   └── spam.csv              # Dataset (SMS Spam Collection from Kaggle)
+│
+├── src/
+│   ├── preprocess.py         # Data cleaning & preprocessing functions
+│   ├── train.py              # Training the model
+│   ├── evaluate.py           # Model evaluation
+│   └── predict.py            # Predict new email/spam messages
+    └──__init__.py 
+│
+├── models/
+│   └── spam_classifier.pkl   # Saved trained model
+│
+├── app/
+│   └── app.py                # Flask app for real-time spam detection
+    └──__init__.py 
+│
+├── requirements.txt          # Dependencies
+├── README.md                 # Project documentation
+└── main.py                   # Entry point (runs training + evaluation)
